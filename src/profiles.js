@@ -30,8 +30,9 @@ const BUILTIN_PROFILES = {
       aliases: ['rfc9580']
     },
     'security': {
-      description: 'generate v6 keys using Ed448/X448 with SEIPDv2 feature flag',
-      options: { type: 'curve448', config: { v6Keys: true, aeadProtect: true } }
+      description: 'generate v6 keys using PQC with SEIPDv2 feature flag',
+      options: { type: 'pqc', config: { v6Keys: true, aeadProtect: true } },
+      aliases: ['rfc9980']
     }
   }
 };
